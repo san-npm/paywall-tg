@@ -17,6 +17,8 @@ const langMeta = {
   uk: { title: 'Telegram Paywall для Монетизації Спільнот', description: 'Запустіть Telegram Paywall для монетизації доступу до спільнот, платного контенту та цифрових продуктів з оплатою через Telegram Stars.', htmlLang: 'uk' },
 };
 
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   return SUPPORTED_LANGS.map((lang) => ({ lang }));
 }
