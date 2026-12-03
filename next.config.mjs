@@ -55,6 +55,11 @@ const nextConfig = {
         headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow, noarchive, nosnippet' }],
       })),
       {
+        // Agent-discovery links on marketing pages (was proxy.js; headers() avoids a function call per page).
+        source: '/((?!api|_next|_vercel|buy|create|edit|dashboard|purchases|.*\\..*).*)',
+        headers: [{ key: 'Link', value: '</llms.txt>; rel="describedby"; type="text/plain", </llms-full.txt>; rel="alternate"; type="text/plain", </.well-known/api-catalog>; rel="http://www.iana.org/assignments/relation/api-catalog"; type="application/linkset+json", </sitemap.xml>; rel="sitemap"; type="application/xml"' }],
+      },
+      {
         source: '/:path*',
         headers: [
           { key: 'X-Content-Type-Options', value: 'nosniff' },
