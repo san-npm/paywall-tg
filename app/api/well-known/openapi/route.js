@@ -80,6 +80,8 @@ paths:
         '429': { description: Rate limited }
 `;
 
+export const dynamic = 'force-static';
+
 export function GET() {
   return new NextResponse(SPEC, {
     headers: {

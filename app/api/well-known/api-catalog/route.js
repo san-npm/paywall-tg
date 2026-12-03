@@ -3,6 +3,8 @@ import { SITE_URL } from '@/lib/seo';
 
 // RFC 9727 API Catalog in linkset+json (RFC 9264) form. Agents hit
 // /.well-known/api-catalog; next.config rewrite forwards here.
+export const dynamic = 'force-static';
+
 export function GET() {
   const linkset = {
     linkset: [

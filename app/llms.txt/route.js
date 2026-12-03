@@ -2,6 +2,7 @@ import { SITE_URL } from '@/lib/seo';
 import { MIN_PRICE_STARS, MAX_PRICE_STARS } from '@/lib/config';
 
 export const runtime = 'nodejs';
+export const dynamic = 'force-static';
 
 export async function GET() {
   const body = [
